@@ -157,4 +157,4 @@ python test_workflow.py
 ## Team
 
 - **Anusha Porishetti**: AI and backend (database, verification, Hindsight, Groq)
-- **YOUR_TEAMMATE_NAME**: frontend and integration
+- **Vaddireddy Praveen reddy**: frontend and integration
